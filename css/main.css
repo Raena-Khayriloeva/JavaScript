@@ -1,0 +1,25 @@
+body {
+    background-color: azure;
+}
+
+.hide {
+    display: none;
+}
+
+.tabs {
+    display: flex;
+    flex-direction: row;
+}
+
+.content-tab {
+    padding: 10px;
+    border: 1px solid blue;
+    border-radius: 5px;
+}
+.content-tab:hover {
+    background-color: lightgoldenrodyellow;
+}
+.active {
+    background-color: red;
+}
+

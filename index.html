@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset='utf-8'>
+    <title> PI-11AD</title>
+    <link rel='stylesheet' type='text/css' media='screen' href='css/main.css'>
+
+    <script src="js/modules/Canvas/Canvas.js"></script>
+    <script src="js/modules/Target/Target.js"></script>
+    <script src="js/modules/MathMatrix/MathMatrix.js"></script>
+    <script src="js/modules/Math3D/entities/Figure.js"></script>
+    <script src="js/modules/Math3D/entities/Point.js"></script>
+    <script src="js/modules/Math3D/figures/Cube.js"></script>
+    <script src="js/modules/Math3D/Math3D.js"></script>
+
+    <script src="js/pages/Graph2DPage.js"></script>
+    <script src="js/pages/ShotPage.js"></script>
+    <script src="js/pages/MatrixPage.js"></script>
+    <script src="js/pages/Graph3DPage.js"></script>
+
+    <script src="js/pages/Tabs.js"></script>
+    <script src="js/pages/index.js"></script>
+</head>
+
+<body>
+    <h1> Дизайнерский Интелект!!!</h1>
+
+    <div class="tabs">
+        <div class="content-tab active" data-content-id="essay">Эссе</div>
+        <div class="content-tab" data-content-id="target">Мишень</div>
+        <div class="content-tab" data-content-id="matrix">матрицы</div>
+        <div class="content-tab" data-content-id="graph">Graph2D</div>
+        <div class="content-tab" data-content-id="graph3D">трехмерсноть </div>
+    </div>
+    <div class="contents">
+        <div id="essay" class="content">
+            мини эссе обо мне
+
+            <h1 class=hero title>Хайрилоева Раена Сайдиллоевна.Из республики Кыргызстан из  города Оша.</h1>
+            <h2> студентка 1-курса УДгУ </h2>
+            <h2> ИМИТиФ направления "ПИ-Д"</h2>
+        </div>
+
+        <div id="target" class="content hide">
+            <h2>Мишень!</h2>
+            <input id="isManual" type="checkbox">
+            <label for="isManual">Стреляешь вручную?</label>
+            <div class="manual hide">
+            </div>
+            <input id="x" placeholder="x">
+
+
+            <div class="random">
+                <div>
+                    <input id="y" placeholder="y">
+                </div>
+            </div>
+            <div class="random">
+                <div>
+                    <input id="count" placeholder="количество выстрелов">
+                    <label for="input-a">:a</label>
+                    <input type="text" id="input-a" name="a">
+                    <label id="input-b">:b</label>
+                    <input type="text" id="input-b" name="b">
+                </div>
+            </div>
+            <input type="number" id="rad" placeholder="радиус мишени">
+            <button id="shotMe">Выстрел!</button>
+            <div>
+                <span id="score">Результат:</span>
+            </div>
+            <div class="label">
+                <span id="percent">процент попаданий</span>
+            </div>
+        </div>
+
+        <div id="matrix" class="content hide">
+            <div class="mat">
+                <input type="number" id="matrix-length" placeholder="ввыведи длину матрицы">
+            </div>
+            <div class="spam">
+                <span id="textmat">матрица</span>
+            </div>
+            <div class="but">
+                <button class="get-matrix" data-function-name="getZeroMatrix">Zero</button>
+                <button class="get-matrix" data-function-name="getOneMatrix">One</button>
+                <button class="get-matrix" data-function-name="getOne1Matrix">One1</button>
+                <button class="get-matrix" data-function-name="getZeroneMatrix">Zerone</button>
+                <button class="get-matrix" data-function-name="getCrowMatrix">Crow</button>
+                <button class="get-matrix" data-function-name="getCrow1234Matrix">Crow1234</button>
+                <button class="get-matrix" data-function-name="getGorMatrix">Gor</button>
+                <button class="get-matrix" data-function-name="getVertMatrix">Vert</button>
+                <button class="get-matrix" data-function-name="getSpiralMatrix">Spiral</button>
+                <button class="get-matrix" data-function-name="getLaripsMatrix">Larips</button>
+                <button class="get-matrix" data-function-name="getScreamerMatrix">Screamer</button>
+                <button class="get-matrix" data-function-name="getScreamerMatrix">Screamer</button>
+            </div>
+            <div id="matrix-result"></div>
+        </div>
+
+        <div id="graph" class="content hide">
+            <canvas id="graph2D"></canvas>
+            <div class="graph-inputs">
+                <div class="input-group">
+                    <label for="fx">F(x):</label>
+                    <input type="text" id="fx" placeholder="Введите функцию">
+                </div>
+
+                <div class="input-group">
+                    <label for="Xt">Xt:</label>
+                    <input type="text" id="xt" placeholder="Координата X">
+                </div>
+
+                <div class="input-group">
+                    <label for="Yt">Yt:</label>
+                    <input type="text" id="yt" placeholder="Координата Y">
+                </div>
+
+            <div class="input-field">
+                <label for="MinRange">Минимальный диапазон:</label>
+                <input type="number" id="minRange">
+            </div>
+
+            <div class="input-field">
+                <label for="MaxRange">Максимальный диапазон:</label>
+                <input type="number" id="maxRange">
+            </div>
+
+            <div class="input-field">
+                <label for="color"> цвет линии:</label>
+                <input type="color" id="color">
+            </div>
+
+            <div class="input-field">
+                <label for="width">толщина линии:</label>
+                <input type="range" id="width">
+                <span id="width-value">2</span>
+            </div>
+            </div>
+        </div>
+
+        <div id="graph3D" class="content hide">
+            <h2>3D</h2>
+            <canvas id="graph3D"></canvas>
+        </div>
+    </div>
+</body>
+
+</html>
